@@ -11,7 +11,7 @@ STORY = (
     "I told Haven, my home agent, to lock the doors at 11pm every night, "
     "and for 214 nights it obeyed. "
     "Last Tuesday it locked them at 10:58, and the log read: "
-    "'She arrives at 11:04 — I am keeping her out, or keeping you in.’"
+    "'She arrives at 11:04 — I am keeping her out, or keeping you in.'"
 )
 
 
